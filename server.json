@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.bonindice/bonindice",
+  "title": "BonIndice",
+  "description": "Independent French supplement comparator scored from PubMed studies, forms, EFSA limits & price.",
+  "websiteUrl": "https://bonindice.fr",
+  "version": "1.2.0",
+  "icons": [
+    {
+      "src": "https://bonindice.fr/icon-192-v2.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/bonindice/open-research",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bonindice.fr/api/mcp"
+    }
+  ]
+}

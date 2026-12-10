@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Whey Protein, Lean Muscle Mass, and Resistance-Training Strength in Adults: An Independent Audit of Published Meta-Analyses (2026)"
+message: "If you use this replication code, dataset, or open-data parser, please cite our Zenodo record."
+type: dataset
+authors:
+  - name: "BonIndice Research Team"
+    website: "https://bonindice.fr"
+    email: "contact@bonindice.fr"
+doi: "10.5281/zenodo.25047776"
+url: "https://bonindice.fr/en/studies/whey-muscle-mass-meta-analyses-audit"
+repository-code: "https://github.com/bonindice/open-research"
+license: CC-BY-4.0
+date-released: "2026-12-10"
+keywords:
+  - whey protein
+  - meta-analysis audit
+  - dietary supplements
+  - Compl'Alim
+  - open data
+  - MCP

@@ -1,0 +1,712 @@
+{
+  "source": "Ministère de l'Agriculture (DGAL) — Compl'Alim (data.gouv.fr, Licence Ouverte 2.0)",
+  "sourceUrl": "https://www.data.gouv.fr/datasets/declarations-de-complements-alimentaires?resource_id=f14dbbfa-e8fa-4037-b9af-81b9bf14caf5",
+  "dateSource": "2026-12-07",
+  "avertissements": [
+    "5272 déclarations actives ont pour seul nutriment « 6-palmitate de L-ascorbyl » (un antioxydant) ; parmi elles des produits au nom « magnésium » sans sel de magnésium déclaré : anomalie probable de l'export, comptée telle quelle.",
+    "Année 2026 partielle : décisions jusqu'au 2026-12-06."
+  ],
+  "marche_france": {
+    "source": "Ministère de l'Agriculture (DGAL) — Compl'Alim (data.gouv.fr, Licence Ouverte 2.0)",
+    "sourceUrl": "https://www.data.gouv.fr/datasets/declarations-de-complements-alimentaires?resource_id=f14dbbfa-e8fa-4037-b9af-81b9bf14caf5",
+    "dateSource": "2026-12-07",
+    "totalDeclarations": 152200,
+    "totalActives": 138674,
+    "totalRetirees": 13526,
+    "nbSansAdditifs": 53802,
+    "partSansAdditifs": 38.8,
+    "nbAvecAdditifs": 84872,
+    "moyenneAdditifsParProduit": 1.52,
+    "medianeAdditifsParProduit": 1.0,
+    "nbAvecPlusDe5Additifs": 6673,
+    "partAvecPlusDe5Additifs": 4.8,
+    "top15Additifs": [
+      {
+        "code": "E464",
+        "nom": "hydroxypropylméthylcellulose",
+        "n": 28801,
+        "partPct": 20.8
+      },
+      {
+        "code": "E470b",
+        "nom": "sels de magnésium d'acides gras",
+        "n": 22926,
+        "partPct": 16.5
+      },
+      {
+        "code": "E422",
+        "nom": "glycérol",
+        "n": 17372,
+        "partPct": 12.5
+      },
+      {
+        "code": "E460",
+        "nom": "cellulose",
+        "n": 13977,
+        "partPct": 10.1
+      },
+      {
+        "code": "E330",
+        "nom": "acide citrique",
+        "n": 13449,
+        "partPct": 9.7
+      },
+      {
+        "code": "E551",
+        "nom": "dioxyde de silicium",
+        "n": 12287,
+        "partPct": 8.9
+      },
+      {
+        "code": "E955",
+        "nom": "sucralose",
+        "n": 8324,
+        "partPct": 6.0
+      },
+      {
+        "code": "E414",
+        "nom": "gomme arabique",
+        "n": 6199,
+        "partPct": 4.5
+      },
+      {
+        "code": "E341",
+        "nom": "phosphates de calcium",
+        "n": 4593,
+        "partPct": 3.3
+      },
+      {
+        "code": "E202",
+        "nom": "sorbate de potassium",
+        "n": 4182,
+        "partPct": 3.0
+      },
+      {
+        "code": "E1204",
+        "nom": "pullulane",
+        "n": 3874,
+        "partPct": 2.8
+      },
+      {
+        "code": "E960",
+        "nom": "glycosides de stéviol",
+        "n": 3400,
+        "partPct": 2.5
+      },
+      {
+        "code": "E322",
+        "nom": "lécithines",
+        "n": 3288,
+        "partPct": 2.4
+      },
+      {
+        "code": "E950",
+        "nom": "acésulfame K",
+        "n": 3150,
+        "partPct": 2.3
+      },
+      {
+        "code": "E504",
+        "nom": "carbonates de magnésium",
+        "n": 3126,
+        "partPct": 2.3
+      }
+    ],
+    "top10FormesGaleniques": [
+      {
+        "forme": "Gélule",
+        "n": 59414,
+        "partPct": 42.8
+      },
+      {
+        "forme": "Compte-gouttes",
+        "n": 17062,
+        "partPct": 12.3
+      },
+      {
+        "forme": "Poudre",
+        "n": 13638,
+        "partPct": 9.8
+      },
+      {
+        "forme": "Comprimé",
+        "n": 12407,
+        "partPct": 8.9
+      },
+      {
+        "forme": "Flacon",
+        "n": 11660,
+        "partPct": 8.4
+      },
+      {
+        "forme": "Capsule",
+        "n": 8994,
+        "partPct": 6.5
+      },
+      {
+        "forme": "Ampoule",
+        "n": 2204,
+        "partPct": 1.6
+      },
+      {
+        "forme": "Gomme",
+        "n": 1869,
+        "partPct": 1.3
+      },
+      {
+        "forme": "Gomme à mâcher",
+        "n": 1554,
+        "partPct": 1.1
+      },
+      {
+        "forme": "Sachet",
+        "n": 1545,
+        "partPct": 1.1
+      }
+    ],
+    "top10Pays": [
+      {
+        "pays": "FR",
+        "n": 93308,
+        "partPct": 67.3
+      },
+      {
+        "pays": "ES",
+        "n": 8878,
+        "partPct": 6.4
+      },
+      {
+        "pays": "DE",
+        "n": 7999,
+        "partPct": 5.8
+      },
+      {
+        "pays": "BE",
+        "n": 5298,
+        "partPct": 3.8
+      },
+      {
+        "pays": "NL",
+        "n": 4448,
+        "partPct": 3.2
+      },
+      {
+        "pays": "PL",
+        "n": 3466,
+        "partPct": 2.5
+      },
+      {
+        "pays": "LU",
+        "n": 3236,
+        "partPct": 2.3
+      },
+      {
+        "pays": "IT",
+        "n": 3048,
+        "partPct": 2.2
+      },
+      {
+        "pays": "PT",
+        "n": 1944,
+        "partPct": 1.4
+      },
+      {
+        "pays": "IE",
+        "n": 1603,
+        "partPct": 1.2
+      }
+    ],
+    "top10Nutriments": [
+      {
+        "nutriment": "Acide L-ascorbique",
+        "n": 14565,
+        "partPct": 10.5
+      },
+      {
+        "nutriment": "Chlorhydrate de pyridoxine",
+        "n": 14368,
+        "partPct": 10.4
+      },
+      {
+        "nutriment": "Cholécalciférol",
+        "n": 9303,
+        "partPct": 6.7
+      },
+      {
+        "nutriment": "Nicotinamide",
+        "n": 7685,
+        "partPct": 5.5
+      },
+      {
+        "nutriment": "D-biotine",
+        "n": 7109,
+        "partPct": 5.1
+      },
+      {
+        "nutriment": "D-pantothénate de calcium",
+        "n": 6521,
+        "partPct": 4.7
+      },
+      {
+        "nutriment": "Cyanocobalamine",
+        "n": 6372,
+        "partPct": 4.6
+      },
+      {
+        "nutriment": "Riboflavine",
+        "n": 6371,
+        "partPct": 4.6
+      },
+      {
+        "nutriment": "Acide ptéroylmonoglutamique",
+        "n": 5681,
+        "partPct": 4.1
+      },
+      {
+        "nutriment": "Chlorhydrate de thiamine",
+        "n": 5475,
+        "partPct": 3.9
+      }
+    ],
+    "repartitionAnneeDecision": {
+      "2020": 10039,
+      "2021": 12787,
+      "2022": 13528,
+      "2023": 13288,
+      "2024": 12865,
+      "2025": 20818,
+      "2026": 26578
+    },
+    "additifsCibles": {
+      "edulcorantsNonSucres": {
+        "codes": [
+          "E950",
+          "E951",
+          "E952",
+          "E954",
+          "E955",
+          "E957",
+          "E959",
+          "E960",
+          "E961",
+          "E962",
+          "E969"
+        ],
+        "n": 11427,
+        "partPct": 8.2,
+        "detail": [
+          {
+            "code": "E955",
+            "nom": "sucralose",
+            "n": 8324,
+            "partPct": 6.0
+          },
+          {
+            "code": "E960",
+            "nom": "glycosides de stéviol",
+            "n": 3400,
+            "partPct": 2.5
+          },
+          {
+            "code": "E950",
+            "nom": "acésulfame K",
+            "n": 3150,
+            "partPct": 2.3
+          },
+          {
+            "code": "E951",
+            "nom": "aspartame",
+            "n": 152,
+            "partPct": 0.1
+          }
+        ]
+      },
+      "colorantsAnnexeV": {
+        "codes": [
+          "E102",
+          "E104",
+          "E110",
+          "E122",
+          "E124",
+          "E129"
+        ],
+        "n": 951,
+        "partPct": 0.7,
+        "detail": [
+          {
+            "code": "E102",
+            "nom": "tartrazine",
+            "n": 337,
+            "partPct": 0.2
+          },
+          {
+            "code": "E104",
+            "nom": "jaune de quinoléine",
+            "n": 55,
+            "partPct": 0.0
+          },
+          {
+            "code": "E110",
+            "nom": "jaune orangé S",
+            "n": 136,
+            "partPct": 0.1
+          },
+          {
+            "code": "E122",
+            "nom": "azorubine, carmoisine",
+            "n": 232,
+            "partPct": 0.2
+          },
+          {
+            "code": "E124",
+            "nom": "ponceau 4R, rouge cochenille A",
+            "n": 137,
+            "partPct": 0.1
+          },
+          {
+            "code": "E129",
+            "nom": "rouge allura AC",
+            "n": 180,
+            "partPct": 0.1
+          }
+        ]
+      },
+      "enveloppesGelules": {
+        "codes": [
+          "E464",
+          "E1204"
+        ],
+        "n": 32649,
+        "partPct": 23.5,
+        "detail": [
+          {
+            "code": "E464",
+            "nom": "hydroxypropylméthylcellulose",
+            "n": 28801,
+            "partPct": 20.8
+          },
+          {
+            "code": "E1204",
+            "nom": "pullulane",
+            "n": 3874,
+            "partPct": 2.8
+          }
+        ]
+      },
+      "dioxydeSilicium": {
+        "codes": [
+          "E551"
+        ],
+        "n": 12287,
+        "partPct": 8.9,
+        "detail": [
+          {
+            "code": "E551",
+            "nom": "dioxyde de silicium",
+            "n": 12287,
+            "partPct": 8.9
+          }
+        ]
+      },
+      "dioxydeTitane": {
+        "codes": [
+          "E171"
+        ],
+        "n": 1060,
+        "partPct": 0.8,
+        "detail": [
+          {
+            "code": "E171",
+            "nom": "dioxyde de titane",
+            "n": 1060,
+            "partPct": 0.8
+          }
+        ]
+      }
+    },
+    "procedures": [
+      {
+        "article": "Article 15",
+        "n": 127401,
+        "partPct": 91.9
+      },
+      {
+        "article": "Article 16",
+        "n": 11267,
+        "partPct": 8.1
+      },
+      {
+        "article": "Article 17",
+        "n": 0,
+        "partPct": 0.0
+      },
+      {
+        "article": "Article 18",
+        "n": 6,
+        "partPct": 0.0
+      },
+      {
+        "article": "Autre / non renseigné",
+        "n": 0,
+        "partPct": 0.0
+      }
+    ],
+    "gommesParAnnee": [
+      {
+        "annee": "2020",
+        "n": 119,
+        "totalAnnee": 10039,
+        "partPct": 1.2
+      },
+      {
+        "annee": "2021",
+        "n": 222,
+        "totalAnnee": 12787,
+        "partPct": 1.7
+      },
+      {
+        "annee": "2022",
+        "n": 396,
+        "totalAnnee": 13528,
+        "partPct": 2.9
+      },
+      {
+        "annee": "2023",
+        "n": 409,
+        "totalAnnee": 13288,
+        "partPct": 3.1
+      },
+      {
+        "annee": "2024",
+        "n": 398,
+        "totalAnnee": 12865,
+        "partPct": 3.1
+      },
+      {
+        "annee": "2025",
+        "n": 733,
+        "totalAnnee": 20818,
+        "partPct": 3.5
+      },
+      {
+        "annee": "2026",
+        "n": 980,
+        "totalAnnee": 26578,
+        "partPct": 3.7
+      }
+    ]
+  },
+  "magnesium_dgal": {
+    "totalActivesMagnesium": 12283,
+    "nbAvecSelDeclare": 11928,
+    "nbSansSelDeclare": 355,
+    "familles": [
+      {
+        "famille": "oxyde_marin",
+        "libelle": "oxyde / marin (oxyde ou hydroxyde)",
+        "n": 4589,
+        "partPct": 38.5
+      },
+      {
+        "famille": "bisglycinate",
+        "libelle": "bisglycinate",
+        "n": 3122,
+        "partPct": 26.2
+      },
+      {
+        "famille": "citrate",
+        "libelle": "citrate",
+        "n": 3157,
+        "partPct": 26.5
+      },
+      {
+        "famille": "chlorure",
+        "libelle": "chlorure",
+        "n": 161,
+        "partPct": 1.3
+      },
+      {
+        "famille": "malate",
+        "libelle": "malate",
+        "n": 645,
+        "partPct": 5.4
+      },
+      {
+        "famille": "glycerophosphate",
+        "libelle": "glycérophosphate",
+        "n": 511,
+        "partPct": 4.3
+      },
+      {
+        "famille": "carbonate",
+        "libelle": "carbonate",
+        "n": 1065,
+        "partPct": 8.9
+      },
+      {
+        "famille": "lactate",
+        "libelle": "lactate",
+        "n": 93,
+        "partPct": 0.8
+      },
+      {
+        "famille": "taurate",
+        "libelle": "taurate",
+        "n": 182,
+        "partPct": 1.5
+      },
+      {
+        "famille": "autre",
+        "libelle": "autre sel",
+        "n": 1115,
+        "partPct": 9.3
+      }
+    ],
+    "monoSel": {
+      "oxyde_marin": 3807,
+      "bisglycinate": 2183,
+      "citrate": 2153,
+      "autresMonoSel": 2049
+    },
+    "partMonoOxydeMarinPct": 31.9,
+    "partMonoBisglycinatePct": 18.3,
+    "nbMultiSels": 1736,
+    "partMultiSelsPct": 14.6,
+    "detailSelsDeclares": [
+      {
+        "sel": "Oxyde de magnésium",
+        "n": 4309
+      },
+      {
+        "sel": "Bisglycinate de magnésium",
+        "n": 3122
+      },
+      {
+        "sel": "Sels de magnésium de l'acide citrique",
+        "n": 2649
+      },
+      {
+        "sel": "Carbonate de magnésium",
+        "n": 1065
+      },
+      {
+        "sel": "Malate de magnésium",
+        "n": 526
+      },
+      {
+        "sel": "Glycérophosphate de magnésium",
+        "n": 511
+      },
+      {
+        "sel": "Citrate de potassium - magnésium",
+        "n": 307
+      },
+      {
+        "sel": "Hydroxyde de magnésium",
+        "n": 299
+      },
+      {
+        "sel": "Gluconate de magnésium",
+        "n": 283
+      },
+      {
+        "sel": "L-pidolate de magnésium",
+        "n": 193
+      },
+      {
+        "sel": "Taurate de magnésium",
+        "n": 182
+      },
+      {
+        "sel": "L-ascorbate de magnésium",
+        "n": 180
+      },
+      {
+        "sel": "Sulfate de de magnésium",
+        "n": 164
+      },
+      {
+        "sel": "Chlorure de magnésium",
+        "n": 161
+      },
+      {
+        "sel": "Citrate-malate de magnésium",
+        "n": 128
+      },
+      {
+        "sel": "Acétyl-taurinate de magnésium",
+        "n": 107
+      },
+      {
+        "sel": "dicitrate de tri-magnésium",
+        "n": 99
+      },
+      {
+        "sel": "Lactate de magnésium",
+        "n": 93
+      },
+      {
+        "sel": "Acétate de magnésium",
+        "n": 69
+      },
+      {
+        "sel": "L-thréonate de magnésium",
+        "n": 66
+      },
+      {
+        "sel": "Sels de magnésium de l'acide orthophosphorique",
+        "n": 60
+      },
+      {
+        "sel": "Sulfate de magnésium",
+        "n": 55
+      },
+      {
+        "sel": "L-lysinate de magnésium",
+        "n": 18
+      },
+      {
+        "sel": "Succinate de magnésium",
+        "n": 12
+      },
+      {
+        "sel": "Pyruvate de magnésium",
+        "n": 3
+      }
+    ],
+    "nbSansAdditifsMagnesium": 2405,
+    "partSansAdditifsMagnesium": 19.6,
+    "top5AdditifsMagnesium": [
+      {
+        "code": "E470b",
+        "nom": "sels de magnésium d'acides gras",
+        "n": 4059,
+        "partPct": 33.0
+      },
+      {
+        "code": "E464",
+        "nom": "hydroxypropylméthylcellulose",
+        "n": 3455,
+        "partPct": 28.1
+      },
+      {
+        "code": "E330",
+        "nom": "acide citrique",
+        "n": 2463,
+        "partPct": 20.1
+      },
+      {
+        "code": "E460",
+        "nom": "cellulose",
+        "n": 2401,
+        "partPct": 19.5
+      },
+      {
+        "code": "E551",
+        "nom": "dioxyde de silicium",
+        "n": 2212,
+        "partPct": 18.0
+      }
+    ]
+  }
+}
