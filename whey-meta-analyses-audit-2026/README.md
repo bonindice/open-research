@@ -7,7 +7,7 @@ Companion dataset and verification script for:
 
 ## Files Included
 
-1. **`bonindice_whey_audit_2026_zenodo.pdf`** — Full 8-page audit report (Tables 1–5, Figures 1–2, full PubMed bibliography).
+1. **`bonindice_whey_audit_2026.pdf`** — Full 7-page audit report (Tables 1–4, Figures 1–2, full PubMed/DOI bibliography).
 2. **`drummond_2026_s15_whey.csv`** — All 35 whey-vs-placebo rows transcribed verbatim from Figure S15 of Drummond et al. (2026, *Translational Sports Medicine*, PMID 41635649, PMC12862422), annotated with PubMed IDs, cohort identifiers (`NCT01749189`, `NCT03247192`, `Mobley 2017 / Roberson 2021`, `Volek 2013 / Aristizabal 2014`), and SD audit notes.
 3. **`drummond_2026_s16_collagen.csv`** — Both collagen-vs-placebo rows from Figure S16 (`Kirmse 2019` PMID 31126103; `Oertzen-Hagemann 2019` PMID 31091754) paired with primary baseline and post-intervention SDs transcribed from Table 1 of each original publication.
 4. **`reproduce_whey_audit_2026.py`** — Self-contained Python 3 verification script (standard library only, zero third-party dependencies).
@@ -18,7 +18,7 @@ Companion dataset and verification script for:
 python3 reproduce_whey_audit_2026.py
 ```
 
-The script verifies and asserts every recalculation reported in Sections 3.1 and 3.2, Figures 1A and 1B, and Table 3 of the report:
+The script verifies and asserts every recalculation reported in Sections 2.1 and 2.2, Figures 1A and 1B, and Table 3 of the report:
 
 - **Figure S15 published reproduction** (k = 35): `g = 0.158` (`0.16`, 95% CI `0.038 to 0.278`)
 - **Figure S16 published reproduction** (k = 2): `g = 0.92` (95% CI `0.46 to 1.38`)

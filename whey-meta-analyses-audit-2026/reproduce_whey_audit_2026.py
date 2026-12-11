@@ -231,7 +231,7 @@ def main() -> None:
             for r in s16
         ]
     )
-    print("\n2. Collagen Harmonization Under Whey SD Rules (Section 3.1 / Figure 1A)")
+    print("\n2. Collagen Harmonization Under Whey SD Rules (Section 2.1 / Figure 1A)")
     print("   Collagen harmonized (r = 0.5) :", fmt(col_r05, 2), " [paper: 0.27 (-0.17 to 0.70)]")
     print("   Collagen final-value SDs      :", fmt(col_final_sd, 2), " [paper: 0.26 (-0.18 to 0.69)]")
     assert round(col_r05["g"], 2) == 0.27 and round(col_r05["lo"], 2) == -0.17 and round(col_r05["hi"], 2) == 0.70
@@ -260,7 +260,7 @@ def main() -> None:
             if r["study"] not in (confirmed_dups | {"Volek 2013"})
         ]
     )
-    print("\n3. Whey S15 Sensitivity to Removing Duplicate Cohorts (Section 3.2 / Figure 1B)")
+    print("\n3. Whey S15 Sensitivity to Removing Duplicate Cohorts (Section 2.2 / Figure 1B)")
     print("   Without confirmed duplicates (31 rows) :", fmt(s15_no_confirmed, 3), " [paper: 0.139 (0.010 to 0.268)]")
     print("   + without Aristizabal 2014   (30 rows) :", fmt(s15_keep_volek, 3), " [paper: 0.141 (0.009 to 0.273)]")
     print("   + without Volek 2013         (30 rows) :", fmt(s15_keep_arist, 3), " [paper: 0.119 (-0.013 to 0.250)]")

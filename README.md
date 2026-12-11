@@ -9,8 +9,8 @@ Reproducible code, public open-data parsers, and machine-readable metadata publi
 ### 1. Whey Protein Meta-Analyses Audit (2026) — [`whey-meta-analyses-audit-2026/`](whey-meta-analyses-audit-2026/)
 Full replication package for our independent audit of two 2026 whey protein network meta-analyses (*Frontiers in Nutrition* PMID 42625626 and *Translational Sports Medicine* PMID 41635649), including transcribed supplementary datasets (`Figure S15` and `Figure S16`), a zero-dependency Python 3 script reproducing every DerSimonian–Laird random-effects Hedges' *g* recalculation and duplicate-cohort sensitivity analysis, and the full PDF report.
 
-- **Zenodo DOI (Version 1)**: [10.5281/zenodo.25047776](https://doi.org/10.5281/zenodo.25047776) (Concept DOI: [10.5281/zenodo.25047775](https://doi.org/10.5281/zenodo.25047775))
-- **OpenAIRE Research Graph**: [explore.openaire.eu/search/result?pid=10.5281/zenodo.25047776](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25047776)
+- **Zenodo DOI (Version 1)**: [10.5281/zenodo.25073470](https://doi.org/10.5281/zenodo.25073470) (Concept DOI: [10.5281/zenodo.25073469](https://doi.org/10.5281/zenodo.25073469))
+- **OpenAIRE Research Graph**: [explore.openaire.eu/search/publication?pid=10.5281/zenodo.25073470](https://explore.openaire.eu/search/publication?pid=10.5281%2Fzenodo.25073470)
 - **Web reports**: [English](https://bonindice.fr/en/studies/whey-muscle-mass-meta-analyses-audit) · [French](https://bonindice.fr/enquetes/whey-masse-musculaire-audit-etudes)
 
 ```bash

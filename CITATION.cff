@@ -6,11 +6,11 @@ authors:
   - name: "BonIndice Research Team"
     website: "https://bonindice.fr"
     email: "contact@bonindice.fr"
-doi: "10.5281/zenodo.25047776"
+doi: "10.5281/zenodo.25073470"
 url: "https://bonindice.fr/en/studies/whey-muscle-mass-meta-analyses-audit"
 repository-code: "https://github.com/bonindice/open-research"
 license: CC-BY-4.0
-date-released: "2026-12-10"
+date-released: "2026-12-11"
 keywords:
   - whey protein
   - meta-analysis audit
